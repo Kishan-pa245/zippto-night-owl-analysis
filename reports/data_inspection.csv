@@ -1,0 +1,8 @@
+file,rows,columns,column_names,missing_cells,exact_duplicate_rows,duplicate_order_id_rows,unique_duplicate_order_ids
+cost_rider_by_hour.csv,24,2,hour|rider_cost_per_order,0,0,,
+customers.csv,42000,3,customer_id|city|signup_date,0,0,,
+experiment_assignment.csv,42000,3,customer_id|experiment_group|assigned_at,0,0,,
+orders.csv,340249,15,order_id|customer_id|store_id|rider_id|city|created_at|source_system|status|gmv|discount|delivery_fee|promo_code|promised_minutes|delivered_minutes|is_test,299820,1133,7404.0,3702.0
+riders.csv,240,2,rider_id|city,0,0,,
+stores.csv,28,3,store_id|city|night_enabled,0,0,,
+cost_sheet.json,1,1,,0,0,,

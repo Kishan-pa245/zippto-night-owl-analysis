@@ -1,0 +1,4 @@
+file,status,count
+orders.csv,DELIVERED,321328
+orders.csv,REFUNDED,10128
+orders.csv,CANCELLED,8793

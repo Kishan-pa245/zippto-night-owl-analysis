@@ -1,0 +1,9 @@
+check,passed,detail
+no exact duplicate rows,True,rows=326986
+no test orders,True,is_test=false
+no cancelled orders,True,status!=CANCELLED
+no duplicate order IDs,True,duplicate_ids=0
+refunds are negative,True,REFUNDED.gmv<0
+IST timestamps parse,True,nulls=0
+city values standardized,True,"['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']"
+night flag is 0-3 IST,True,night=hour <4
